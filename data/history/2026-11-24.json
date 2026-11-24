@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-24",
+ "ts": 1795517558,
+ "picks": [
+  {
+   "key": "solana:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "chain_id": "solana",
+   "chain": "Solana",
+   "symbol": "FIONA",
+   "address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "price_usd": 0.0035440608587636786,
+   "score": 89,
+   "score_kind": "full"
+  },
+  {
+   "key": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+   "chain_id": "base",
+   "chain": "Base",
+   "symbol": "ELSA",
+   "address": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
+   "price_usd": 0.102900327763064,
+   "score": 95,
+   "score_kind": "full"
+  },
+  {
+   "key": "bsc:0xa991f61940095aea0724ef54077223b048c5cf7b",
+   "chain_id": "bsc",
+   "chain": "BNB Chain",
+   "symbol": "DNA",
+   "address": "0xa991f61940095aea0724ef54077223b048c5cf7b",
+   "price_usd": 0.170868218341766,
+   "score": 76,
+   "score_kind": "full"
+  },
+  {
+   "key": "robinhood:0x7de5699d584cd6cc1e22a7da3d603808eac7f088",
+   "chain_id": "robinhood",
+   "chain": "Robinhood Chain",
+   "symbol": "Claude",
+   "address": "0x7de5699d584cd6cc1e22a7da3d603808eac7f088",
+   "price_usd": 0.000102062921359972,
+   "score": 100,
+   "score_kind": "full"
+  },
+  {
+   "key": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+   "chain_id": "robinhood",
+   "chain": "Robinhood Chain",
+   "symbol": "CASHCAT",
+   "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+   "price_usd": 0.0380052666337243,
+   "score": 84,
+   "score_kind": "no-account-sample"
+  },
+  {
+   "key": "solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "chain_id": "solana",
+   "chain": "Solana",
+   "symbol": "mihao",
+   "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "price_usd": 0.005502269940601266,
+   "score": 82,
+   "score_kind": "full"
+  }
+ ],
+ "mention_leaders": [
+  {
+   "key": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+   "symbol": "POWER",
+   "chain": "BNB Chain",
+   "m24": 332096
+  },
+  {
+   "key": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+   "symbol": "BASED",
+   "chain": "BNB Chain",
+   "m24": 187919
+  },
+  {
+   "key": "robinhood:0x7de5699d584cd6cc1e22a7da3d603808eac7f088",
+   "symbol": "Claude",
+   "chain": "Robinhood Chain",
+   "m24": 103026
+  },
+  {
+   "key": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "symbol": "CLAUDIA",
+   "chain": "Solana",
+   "m24": 57375
+  },
+  {
+   "key": "solana:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "symbol": "FIONA",
+   "chain": "Solana",
+   "m24": 19025
+  },
+  {
+   "key": "solana:ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
+   "symbol": "CYBERLEEK",
+   "chain": "Solana",
+   "m24": 9104
+  },
+  {
+   "key": "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "symbol": "CATE",
+   "chain": "Solana",
+   "m24": 7240
+  },
+  {
+   "key": "solana:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "symbol": "ANSEM",
+   "chain": "Solana",
+   "m24": 6527
+  },
+  {
+   "key": "solana:Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+   "symbol": "FLOAT",
+   "chain": "Solana",
+   "m24": 6013
+  },
+  {
+   "key": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+   "symbol": "ELSA",
+   "chain": "Base",
+   "m24": 3939
+  }
+ ]
+}

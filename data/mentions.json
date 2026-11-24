@@ -1,771 +1,649 @@
 {
- "ts": 1795429524,
- "window_start": "2026-11-22T10:07:05Z",
+ "ts": 1795517332,
+ "window_start": "2026-11-23T10:12:59Z",
  "source": "X via agent tools (counts + 25-post sample)",
  "note": "Counts are posts matching the contract address or cashtag. Cashtags can collide across coins with the same ticker.",
  "coins": {
-  "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": {
-   "query": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A OR $hSOL",
+  "solana:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+   "query": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump OR $ANSEM",
    "hourly": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    12,
-    3,
-    0,
-    2,
-    5,
-    0,
-    8,
-    15,
-    24,
-    20,
-    7,
-    9,
-    8,
-    8,
-    8,
-    2,
-    6,
-    14,
-    6
-   ],
-   "m24": 158,
-   "partial_hour": 4,
-   "sample_posts": 24,
-   "sample_unique": 23,
-   "sample_skipped_botlike": 7,
-   "weighted_accounts_sample": 15.5,
-   "weighted_accounts": 102.04,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "solana_daily",
-     "f": 158176
-    },
-    {
-     "u": "0xNickHL",
-     "f": 23499
-    },
-    {
-     "u": "crbpite8",
-     "f": 19796
-    }
-   ]
-  },
-  "solana:7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": {
-   "query": "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump OR $UCASH",
-   "hourly": [
-    0,
-    6,
-    6,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    16,
-    2,
-    5,
-    4,
-    9,
-    5,
-    7,
-    17,
-    10,
-    0,
-    4,
-    28
-   ],
-   "m24": 122,
-   "partial_hour": 1,
-   "sample_posts": 25,
-   "sample_unique": 16,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 15.0,
-   "weighted_accounts": 73.2,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Theblackbullxxx",
-     "f": 184052
-    },
-    {
-     "u": "dexalertsio",
-     "f": 19100
-    },
-    {
-     "u": "0kingblue",
-     "f": 10374
-    }
-   ]
-  },
-  "solana:E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump": {
-   "query": "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump OR $MINELIUS",
-   "hourly": [
-    4,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    0,
-    1,
-    80,
-    78,
-    67,
-    67,
-    32,
-    21,
-    23,
-    49,
-    23,
-    59,
-    54,
-    105,
-    289
-   ],
-   "m24": 955,
-   "partial_hour": 305,
-   "sample_posts": 25,
-   "sample_unique": 11,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 11.5,
-   "weighted_accounts": 439.3,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Theblackbullxxx",
-     "f": 184052
-    },
-    {
-     "u": "speedyswimmerr",
-     "f": 44591
-    },
-    {
-     "u": "0kingblue",
-     "f": 10374
-    }
-   ]
-  },
-  "solana:8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump": {
-   "query": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump OR $BLOB",
-   "hourly": [
-    47,
-    63,
-    90,
-    95,
-    84,
-    97,
-    86,
-    107,
-    87,
-    116,
-    71,
-    55,
-    59,
-    53,
-    63,
-    63,
-    70,
-    64,
-    57,
-    52,
-    48,
-    55,
-    44,
-    50
-   ],
-   "m24": 1676,
-   "partial_hour": 11,
-   "sample_posts": 25,
-   "sample_unique": 25,
-   "sample_skipped_botlike": 4,
-   "weighted_accounts_sample": 12.0,
-   "weighted_accounts": 804.48,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Iruhdam24",
-     "f": 7403
-    },
-    {
-     "u": "bigger_talt",
-     "f": 1469
-    },
-    {
-     "u": "GroveXListingBM",
-     "f": 1057
-    }
-   ]
-  },
-  "solana:BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi": {
-   "query": "BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi OR $MCAT",
-   "hourly": [
-    3,
-    0,
-    24,
-    168,
-    35,
-    56,
-    84,
-    226,
-    201,
-    59,
-    119,
-    44,
-    39,
-    37,
-    19,
-    29,
-    22,
-    21,
-    22,
-    45,
-    31,
-    31,
-    153,
-    52
-   ],
-   "m24": 1520,
-   "partial_hour": 23,
-   "sample_posts": 24,
-   "sample_unique": 20,
-   "sample_skipped_botlike": 2,
-   "weighted_accounts_sample": 16.5,
-   "weighted_accounts": 1045.0,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Theblackbullxxx",
-     "f": 184053
-    },
-    {
-     "u": "speedyswimmerr",
-     "f": 44593
-    },
-    {
-     "u": "missbaddieella1",
-     "f": 12565
-    }
-   ]
-  },
-  "solana:3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump": {
-   "query": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump OR $FSDV15",
-   "hourly": [
-    11,
-    13,
-    47,
-    20,
-    30,
-    14,
-    8,
-    13,
-    2,
-    6,
-    16,
-    9,
-    43,
-    72,
-    53,
-    12,
-    23,
-    16,
-    52,
-    42,
-    46,
-    42,
-    37,
-    34
-   ],
-   "m24": 661,
-   "partial_hour": 18,
-   "sample_posts": 24,
-   "sample_unique": 20,
-   "sample_skipped_botlike": 2,
-   "weighted_accounts_sample": 17.5,
-   "weighted_accounts": 481.98,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Theblackbullxxx",
-     "f": 184052
-    },
-    {
-     "u": "speedyswimmerr",
-     "f": 44592
-    },
-    {
-     "u": "LinkXinhX",
-     "f": 13450
-    }
-   ]
-  },
-  "solana:7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": {
-   "query": "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump OR $Singularity",
-   "hourly": [
-    99,
-    1000,
-    1218,
-    1025,
-    958,
-    900,
-    1513,
-    1498,
-    1207,
-    1207,
-    1506,
-    1237,
-    1604,
-    1277,
-    1169,
-    1039,
-    803,
-    719,
-    665,
-    609,
-    534,
-    460,
-    435,
-    443
-   ],
-   "m24": 23125,
-   "partial_hour": 84,
-   "sample_posts": 25,
-   "sample_unique": 23,
-   "sample_skipped_botlike": 4,
-   "weighted_accounts_sample": 11.0,
-   "weighted_accounts": 10175.0,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "speedyswimmerr",
-     "f": 44593
-    },
-    {
-     "u": "realMrBit",
-     "f": 1641
-    },
-    {
-     "u": "queencryptosol",
-     "f": 1325
-    }
-   ]
-  },
-  "solana:SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
-   "query": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb OR $SPCX",
-   "hourly": [
-    108,
-    135,
-    185,
-    181,
-    205,
-    298,
-    192,
-    242,
-    210,
-    201,
-    188,
-    151,
-    176,
-    174,
-    168,
-    259,
-    229,
-    151,
+    182,
+    223,
     191,
-    162,
-    142,
-    130,
+    160,
+    213,
+    262,
+    259,
+    244,
+    226,
+    180,
+    198,
+    149,
+    84,
+    114,
+    97,
+    97,
+    89,
+    62,
+    55,
+    62,
     104,
-    154
+    90,
+    190,
+    2996
    ],
-   "m24": 4336,
-   "partial_hour": 22,
+   "m24": 6527,
+   "partial_hour": 1131,
    "sample_posts": 25,
    "sample_unique": 24,
-   "sample_skipped_botlike": 2,
-   "weighted_accounts_sample": 16.0,
-   "weighted_accounts": 2775.04,
+   "sample_skipped_botlike": 1,
+   "weighted_accounts_sample": 17.0,
+   "weighted_accounts": 4438.36,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "0kingblue",
-     "f": 10374
+     "u": "STACCoverflow",
+     "f": 42112
     },
     {
-     "u": "AHart1974",
-     "f": 5243
+     "u": "Sejan71",
+     "f": 30914
     },
     {
-     "u": "MikeCAGR",
-     "f": 3094
-    }
-   ]
-  },
-  "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
-   "query": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM OR $CLAUDIA",
-   "hourly": [
-    803,
-    1213,
-    1628,
-    1783,
-    2225,
-    2323,
-    2452,
-    2697,
-    2610,
-    2507,
-    2532,
-    4651,
-    4179,
-    4093,
-    2778,
-    3033,
-    2862,
-    2748,
-    2021,
-    1535,
-    1118,
-    1034,
-    875,
-    899
-   ],
-   "m24": 54599,
-   "partial_hour": 270,
-   "sample_posts": 25,
-   "sample_unique": 25,
-   "sample_skipped_botlike": 4,
-   "weighted_accounts_sample": 12.5,
-   "weighted_accounts": 27299.5,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "natachadiz",
-     "f": 42917
-    },
-    {
-     "u": "AnotherChango_c",
-     "f": 10493
-    },
-    {
-     "u": "YAROHE2",
-     "f": 1965
+     "u": "basilda_a",
+     "f": 18043
     }
    ]
   },
   "solana:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": {
    "query": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump OR $FIONA",
    "hourly": [
-    445,
-    517,
-    601,
-    699,
-    748,
-    787,
-    757,
-    697,
-    581,
-    563,
-    615,
-    511,
-    576,
-    647,
-    655,
-    593,
-    525,
-    425,
-    411,
-    441,
-    346,
-    290,
-    224,
-    268
+    173,
+    310,
+    299,
+    336,
+    387,
+    362,
+    394,
+    485,
+    543,
+    634,
+    805,
+    610,
+    1506,
+    2705,
+    1998,
+    1481,
+    1326,
+    1014,
+    897,
+    744,
+    592,
+    490,
+    462,
+    472
    ],
-   "m24": 12922,
-   "partial_hour": 64,
+   "m24": 19025,
+   "partial_hour": 157,
    "sample_posts": 25,
-   "sample_unique": 24,
-   "sample_skipped_botlike": 4,
-   "weighted_accounts_sample": 13.0,
-   "weighted_accounts": 6719.44,
+   "sample_unique": 23,
+   "sample_skipped_botlike": 2,
+   "weighted_accounts_sample": 14.0,
+   "weighted_accounts": 10654.0,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "Kirghisz",
-     "f": 28849
+     "u": "Theblackbullxxx",
+     "f": 184095
     },
     {
-     "u": "SheilaGrayTV",
-     "f": 17771
+     "u": "BuHarilife",
+     "f": 19567
     },
     {
-     "u": "eletrokiddeath",
-     "f": 2189
+     "u": "Loveth8879",
+     "f": 7458
     }
    ]
   },
   "solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "query": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump OR $mihao",
    "hourly": [
-    147,
-    162,
+    157,
+    136,
+    157,
+    176,
+    168,
+    214,
+    205,
+    179,
+    328,
+    203,
     184,
-    315,
-    296,
-    254,
-    248,
-    253,
-    227,
-    180,
-    254,
-    249,
-    146,
-    121,
+    173,
     133,
-    141,
-    92,
+    127,
+    120,
+    86,
+    103,
+    100,
     97,
-    106,
-    146,
-    141,
-    137,
-    94,
-    158
+    84,
+    134,
+    114,
+    133,
+    391
    ],
-   "m24": 4281,
-   "partial_hour": 65,
+   "m24": 3902,
+   "partial_hour": 108,
    "sample_posts": 25,
-   "sample_unique": 24,
+   "sample_unique": 23,
    "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 21.0,
-   "weighted_accounts": 3596.04,
+   "weighted_accounts_sample": 16.5,
+   "weighted_accounts": 2575.32,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "Kingstaccz",
-     "f": 261937
+     "u": "0x_abu",
+     "f": 23159
     },
     {
-     "u": "juliadziesinska",
-     "f": 48723
+     "u": "dexalertsio",
+     "f": 19106
     },
     {
-     "u": "speedyswimmerr",
-     "f": 44593
+     "u": "alpinestar17",
+     "f": 18815
     }
    ]
   },
-  "solana:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": {
-   "query": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump OR $DIGS",
+  "solana:BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi": {
+   "query": "BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi OR $MCAT",
    "hourly": [
-    67,
-    150,
-    184,
-    189,
-    213,
-    178,
-    206,
-    181,
-    163,
-    166,
-    149,
-    103,
-    107,
-    97,
-    114,
-    103,
-    86,
-    79,
-    84,
-    56,
+    47,
+    49,
     55,
-    58,
-    56,
-    43
+    30,
+    22,
+    20,
+    36,
+    22,
+    23,
+    27,
+    40,
+    17,
+    18,
+    15,
+    5,
+    8,
+    13,
+    6,
+    7,
+    7,
+    7,
+    4,
+    2,
+    3
    ],
-   "m24": 2887,
-   "partial_hour": 22,
+   "m24": 483,
+   "partial_hour": 5,
+   "sample_posts": 24,
+   "sample_unique": 21,
+   "sample_skipped_botlike": 1,
+   "weighted_accounts_sample": 16.0,
+   "weighted_accounts": 322.0,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "stellarbased",
+     "f": 4876
+    },
+    {
+     "u": "vousfnzfxx",
+     "f": 3782
+    },
+    {
+     "u": "infinity__max",
+     "f": 3646
+    }
+   ]
+  },
+  "solana:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": {
+   "query": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump OR $DCTY",
+   "hourly": [
+    89,
+    144,
+    78,
+    72,
+    93,
+    77,
+    45,
+    89,
+    89,
+    67,
+    63,
+    40,
+    41,
+    34,
+    20,
+    24,
+    22,
+    36,
+    67,
+    62,
+    52,
+    39,
+    52,
+    38
+   ],
+   "m24": 1433,
+   "partial_hour": 20,
    "sample_posts": 25,
-   "sample_unique": 25,
-   "sample_skipped_botlike": 4,
-   "weighted_accounts_sample": 17.5,
-   "weighted_accounts": 2020.9,
+   "sample_unique": 18,
+   "sample_skipped_botlike": 1,
+   "weighted_accounts_sample": 15.0,
+   "weighted_accounts": 859.8,
    "scaled": true,
    "top_mentioners": [
     {
      "u": "Theblackbullxxx",
-     "f": 184053
+     "f": 184100
     },
     {
-     "u": "speedyswimmerr",
-     "f": 44593
+     "u": "cryptoiz_IDN",
+     "f": 38448
     },
     {
      "u": "0kingblue",
-     "f": 10374
+     "f": 10550
+    }
+   ]
+  },
+  "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
+   "query": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM OR $CLAUDIA",
+   "hourly": [
+    857,
+    1493,
+    1955,
+    2760,
+    3654,
+    3833,
+    3683,
+    3028,
+    3053,
+    2946,
+    2924,
+    3040,
+    2823,
+    2947,
+    2943,
+    2976,
+    2915,
+    2700,
+    2143,
+    1632,
+    1018,
+    716,
+    606,
+    730
+   ],
+   "m24": 57375,
+   "partial_hour": 359,
+   "sample_posts": 24,
+   "sample_unique": 24,
+   "sample_skipped_botlike": 4,
+   "weighted_accounts_sample": 14.0,
+   "weighted_accounts": 33468.75,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "JulianProgre",
+     "f": 62113
+    },
+    {
+     "u": "ArnobiCja",
+     "f": 5440
+    },
+    {
+     "u": "jaiverlunatorre",
+     "f": 2393
+    }
+   ]
+  },
+  "solana:CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump": {
+   "query": "CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump OR $Kimchi",
+   "hourly": [
+    54,
+    48,
+    46,
+    64,
+    55,
+    53,
+    42,
+    45,
+    30,
+    28,
+    33,
+    139,
+    164,
+    144,
+    89,
+    84,
+    92,
+    67,
+    67,
+    87,
+    65,
+    60,
+    129,
+    433
+   ],
+   "m24": 2118,
+   "partial_hour": 295,
+   "sample_posts": 25,
+   "sample_unique": 25,
+   "sample_skipped_botlike": 1,
+   "weighted_accounts_sample": 13.5,
+   "weighted_accounts": 1143.72,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "najmn0x_",
+     "f": 2277
+    },
+    {
+     "u": "iwant_kookies",
+     "f": 1743
+    },
+    {
+     "u": "yaseen77152l",
+     "f": 1562
+    }
+   ]
+  },
+  "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": {
+   "query": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump OR $CATE",
+   "hourly": [
+    204,
+    288,
+    358,
+    421,
+    570,
+    515,
+    379,
+    299,
+    407,
+    321,
+    262,
+    306,
+    244,
+    209,
+    303,
+    274,
+    245,
+    170,
+    188,
+    166,
+    147,
+    310,
+    251,
+    403
+   ],
+   "m24": 7240,
+   "partial_hour": 159,
+   "sample_posts": 25,
+   "sample_unique": 11,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 7.5,
+   "weighted_accounts": 2172.0,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "RonPull",
+     "f": 41187
+    },
+    {
+     "u": "BigBlutoz",
+     "f": 25048
+    },
+    {
+     "u": "LEHCTIMNARGLE",
+     "f": 2671
+    }
+   ]
+  },
+  "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": {
+   "query": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A OR $hSOL",
+   "hourly": [
+    9,
+    14,
+    5,
+    14,
+    20,
+    6,
+    8,
+    3,
+    9,
+    2,
+    6,
+    4,
+    2,
+    4,
+    7,
+    6,
+    4,
+    3,
+    2,
+    2,
+    10,
+    10,
+    4,
+    1
+   ],
+   "m24": 155,
+   "partial_hour": 0
+  },
+  "solana:Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
+   "query": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr OR $FLOAT",
+   "hourly": [
+    155,
+    217,
+    423,
+    368,
+    386,
+    271,
+    294,
+    253,
+    224,
+    220,
+    202,
+    234,
+    273,
+    225,
+    185,
+    202,
+    227,
+    228,
+    186,
+    208,
+    201,
+    257,
+    248,
+    326
+   ],
+   "m24": 6013,
+   "partial_hour": 127,
+   "sample_posts": 25,
+   "sample_unique": 25,
+   "sample_skipped_botlike": 4,
+   "weighted_accounts_sample": 15.0,
+   "weighted_accounts": 3607.8,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "BossC_Official",
+     "f": 90857
+    },
+    {
+     "u": "Pulivettisithar",
+     "f": 21086
+    },
+    {
+     "u": "dexalertsio",
+     "f": 19106
+    }
+   ]
+  },
+  "solana:ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg": {
+   "query": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg OR $CYBERLEEK",
+   "hourly": [
+    57,
+    87,
+    85,
+    122,
+    199,
+    1118,
+    1383,
+    1184,
+    888,
+    775,
+    618,
+    459,
+    358,
+    322,
+    285,
+    191,
+    165,
+    126,
+    141,
+    142,
+    99,
+    103,
+    107,
+    90
+   ],
+   "m24": 9104,
+   "partial_hour": 51,
+   "sample_posts": 25,
+   "sample_unique": 25,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 19.0,
+   "weighted_accounts": 6919.04,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "Theblackbullxxx",
+     "f": 184096
+    },
+    {
+     "u": "speedyswimmerr",
+     "f": 44672
+    },
+    {
+     "u": "0kingblue",
+     "f": 10548
+    }
+   ]
+  },
+  "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
+   "query": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "hourly": [
+    2,
+    6,
+    2,
+    0,
+    6,
+    10,
+    10,
+    11,
+    3,
+    4,
+    7,
+    5,
+    1,
+    1,
+    2,
+    2,
+    5,
+    2,
+    1,
+    1,
+    0,
+    4,
+    1,
+    2
+   ],
+   "m24": 88,
+   "partial_hour": 1,
+   "sample_posts": 25,
+   "sample_unique": 19,
+   "sample_skipped_botlike": 1,
+   "weighted_accounts_sample": 13.5,
+   "weighted_accounts": 47.52,
+   "scaled": true,
+   "top_mentioners": [
+    {
+     "u": "Stonkamoto",
+     "f": 16292
+    },
+    {
+     "u": "SlippageRoninX",
+     "f": 2776
+    },
+    {
+     "u": "ChainStriderX",
+     "f": 2529
     }
    ]
   },
   "base:0x29cc30f9d113b356ce408667aa6433589cecbdca": {
    "query": "0x29cc30f9d113b356ce408667aa6433589cecbdca OR $ELSA",
    "hourly": [
-    116,
-    172,
-    169,
-    649,
-    548,
-    444,
-    425,
-    372,
-    279,
-    300,
-    254,
-    241,
-    220,
-    215,
+    112,
+    166,
+    177,
+    196,
+    224,
+    202,
     188,
-    229,
-    225,
-    162,
-    151,
-    146,
-    173,
-    123,
-    131,
-    151
+    197,
+    207,
+    165,
+    195,
+    157,
+    264,
+    210,
+    166,
+    158,
+    156,
+    116,
+    85,
+    119,
+    115,
+    117,
+    127,
+    120
    ],
-   "m24": 6083,
-   "partial_hour": 44,
+   "m24": 3939,
+   "partial_hour": 54,
    "sample_posts": 25,
    "sample_unique": 25,
-   "sample_skipped_botlike": 2,
-   "weighted_accounts_sample": 16.0,
-   "weighted_accounts": 3893.12,
+   "sample_skipped_botlike": 3,
+   "weighted_accounts_sample": 15.0,
+   "weighted_accounts": 2363.4,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "EcchiPlaza",
-     "f": 68687
+     "u": "WaifuYonder",
+     "f": 584132
     },
     {
-     "u": "kurumiizx",
-     "f": 41777
+     "u": "thaiha_nhth",
+     "f": 40524
     },
     {
-     "u": "Mahmoudsardauna",
-     "f": 33364
-    }
-   ]
-  },
-  "base:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": {
-   "query": "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
-   "hourly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    2,
-    1,
-    2,
-    2,
-    1,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "m24": 13,
-   "partial_hour": 0,
-   "sample_posts": 9,
-   "sample_unique": 9,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 5.0,
-   "weighted_accounts": 7.22,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "PeepRadars",
-     "f": 4161
-    },
-    {
-     "u": "chaos_sheesh",
-     "f": 96
-    },
-    {
-     "u": "theuuuhhhh",
-     "f": 46
-    }
-   ]
-  },
-  "base:0x63706e401c06ac8513145b7687a14804d17f814b": {
-   "query": "0x63706e401c06ac8513145b7687a14804d17f814b OR $AAVE",
-   "hourly": [
-    132,
-    132,
-    135,
-    149,
-    180,
-    228,
-    155,
-    112,
-    122,
-    133,
-    90,
-    93,
-    64,
-    85,
-    62,
-    77,
-    81,
-    101,
-    110,
-    94,
-    89,
-    85,
-    71,
-    74
-   ],
-   "m24": 2654,
-   "partial_hour": 24,
-   "sample_posts": 25,
-   "sample_unique": 24,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 15.5,
-   "weighted_accounts": 1645.48,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "DWFVentures",
-     "f": 24055
-    },
-    {
-     "u": "AleaResearch",
-     "f": 23672
-    },
-    {
-     "u": "tradeguru",
-     "f": 8950
+     "u": "HenozaiArt",
+     "f": 36746
     }
    ]
   },
@@ -775,252 +653,117 @@
     0,
     0,
     0,
-    0,
-    0,
-    0,
+    6,
     2,
     0,
     0,
-    1,
+    4,
     0,
-    1,
     0,
-    3,
-    25,
-    2,
-    1,
+    10,
     0,
-    3,
-    1,
-    1,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0
    ],
-   "m24": 40,
+   "m24": 31,
    "partial_hour": 0,
    "sample_posts": 25,
-   "sample_unique": 4,
+   "sample_unique": 1,
    "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 2.5,
-   "weighted_accounts": 4.0,
+   "weighted_accounts_sample": 0.0,
+   "weighted_accounts": 0.0,
    "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Trecryptox",
-     "f": 4868
-    },
-    {
-     "u": "FoFan_eth",
-     "f": 2254
-    },
-    {
-     "u": "BanditcrytoX",
-     "f": 39
-    }
-   ]
-  },
-  "base:0xc52aedec3374422d7510e294cfaa90799595cba3": {
-   "query": "0xc52aedec3374422d7510e294cfaa90799595cba3 OR $Surplus",
-   "hourly": [
-    121,
-    178,
-    189,
-    201,
-    204,
-    237,
-    239,
-    233,
-    199,
-    154,
-    176,
-    133,
-    151,
-    144,
-    184,
-    134,
-    160,
-    130,
-    138,
-    152,
-    172,
-    202,
-    227,
-    210
-   ],
-   "m24": 4268,
-   "partial_hour": 73,
-   "sample_posts": 25,
-   "sample_unique": 24,
-   "sample_skipped_botlike": 4,
-   "weighted_accounts_sample": 14.0,
-   "weighted_accounts": 2390.08,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "ihailmyindia",
-     "f": 14967
-    },
-    {
-     "u": "RedPrecariat",
-     "f": 13179
-    },
-    {
-     "u": "QLATimes",
-     "f": 3221
-    }
-   ]
+   "top_mentioners": []
   },
   "base:0x9b5e262cf9bb04869ab40b19af91d2dc85761722": {
    "query": "0x9b5e262cf9bb04869ab40b19af91d2dc85761722 OR $NOCK",
    "hourly": [
-    4,
-    4,
     3,
-    13,
-    5,
-    5,
-    10,
-    8,
-    3,
-    6,
-    5,
-    2,
-    4,
-    1,
-    3,
-    5,
-    2,
     7,
+    5,
+    5,
+    7,
+    16,
+    12,
+    5,
+    6,
+    10,
+    2,
     3,
     3,
+    5,
+    1,
+    6,
+    2,
+    2,
+    5,
+    4,
+    2,
+    5,
     3,
-    9,
-    14,
-    2
+    0
    ],
-   "m24": 124,
-   "partial_hour": 1,
-   "sample_posts": 25,
-   "sample_unique": 15,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 11.0,
-   "weighted_accounts": 54.56,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "astral_eth_92",
-     "f": 20606
-    },
-    {
-     "u": "eyeworldnews444",
-     "f": 12590
-    },
-    {
-     "u": "RapsoloM",
-     "f": 7686
-    }
-   ]
+   "m24": 119,
+   "partial_hour": 1
   },
   "base:0x23a2847d772803f9efc64b4277b782b06296fe51": {
    "query": "0x23a2847d772803f9efc64b4277b782b06296fe51",
    "hourly": [
     1,
-    21,
-    3,
-    6,
-    12,
-    1,
     2,
     2,
     4,
+    3,
+    5,
+    2,
+    1,
+    3,
+    1,
+    3,
+    4,
+    3,
+    0,
+    0,
     2,
     0,
     2,
     0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
     2,
+    1,
     3,
     0,
     1
    ],
-   "m24": 66,
+   "m24": 45,
    "partial_hour": 0,
-   "sample_posts": 23,
+   "sample_posts": 25,
    "sample_unique": 16,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 11.0,
-   "weighted_accounts": 31.57,
+   "sample_skipped_botlike": 1,
+   "weighted_accounts_sample": 10.0,
+   "weighted_accounts": 18.0,
    "scaled": true,
    "top_mentioners": [
     {
      "u": "ShorterThanFic",
-     "f": 5246
+     "f": 5245
     },
     {
-     "u": "FoFan_eth",
-     "f": 2254
+     "u": "beastymcbeast",
+     "f": 2914
     },
     {
      "u": "kysbalion",
-     "f": 2028
-    }
-   ]
-  },
-  "base:0x44b63af715d5ef02cc3646a6ce96875e11d69e85": {
-   "query": "0x44b63af715d5ef02cc3646a6ce96875e11d69e85 OR $RSGP",
-   "hourly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    3,
-    4,
-    4,
-    4,
-    5,
-    2,
-    1,
-    1,
-    1,
-    1,
-    2,
-    0,
-    0,
-    1
-   ],
-   "m24": 30,
-   "partial_hour": 1,
-   "sample_posts": 17,
-   "sample_unique": 16,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 10.0,
-   "weighted_accounts": 17.65,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "drsamonline",
-     "f": 16964
-    },
-    {
-     "u": "CryptoCaligh",
-     "f": 13554
-    },
-    {
-     "u": "communitybria",
-     "f": 12642
+     "f": 2027
     }
    ]
   },
@@ -1037,53 +780,50 @@
     0,
     0,
     0,
-    3,
-    5,
-    4,
-    3,
-    3,
-    2,
-    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     1,
     0,
     0,
-    0,
-    0,
-    1
+    0
    ],
-   "m24": 24,
+   "m24": 1,
    "partial_hour": 0,
-   "sample_posts": 11,
-   "sample_unique": 9,
+   "sample_posts": 1,
+   "sample_unique": 1,
    "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 5.0,
-   "weighted_accounts": 10.91,
-   "scaled": true,
+   "weighted_accounts_sample": 1.0,
+   "weighted_accounts": 1.0,
+   "scaled": false,
    "top_mentioners": [
     {
-     "u": "AzeyCry",
-     "f": 1551
-    },
-    {
-     "u": "Genilson_noirO",
-     "f": 184
-    },
-    {
-     "u": "moneyglitch_si",
-     "f": 6
+     "u": "cersoy88",
+     "f": 1854
     }
-   ]
+   ],
+   "first_caller": {
+    "u": "cersoy88",
+    "at": "2026-11-24T06:16:38.000Z",
+    "url": "https://x.com/cersoy88/status/2125111330491269603"
+   }
   },
-  "bsc:0x99991c6aabba5a096f24f250b73580f5179b9999": {
-   "query": "0x99991c6aabba5a096f24f250b73580f5179b9999",
+  "bsc:0x0c69199c1562233640e0db5ce2c399a88eb507c7": {
+   "query": "0x0c69199c1562233640e0db5ce2c399a88eb507c7",
    "hourly": [
     0,
     0,
-    1,
-    1,
     0,
-    1,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -1103,32 +843,221 @@
     0,
     0
    ],
+   "m24": 0,
+   "partial_hour": 0,
+   "sample_posts": 0,
+   "sample_unique": 0,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 0.0,
+   "weighted_accounts": 0.0,
+   "scaled": false,
+   "top_mentioners": []
+  },
+  "bsc:0xb0f09ea9ae0515c3551080d4a745c8115aa30e37": {
+   "query": "0xb0f09ea9ae0515c3551080d4a745c8115aa30e37",
+   "hourly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "m24": 3,
    "partial_hour": 0,
    "sample_posts": 3,
-   "sample_unique": 3,
+   "sample_unique": 2,
    "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 1.5,
-   "weighted_accounts": 1.5,
+   "weighted_accounts_sample": 1.0,
+   "weighted_accounts": 1.0,
    "scaled": false,
    "top_mentioners": [
     {
-     "u": "LILCRYPTOWORLD7",
-     "f": 423
+     "u": "coinwings_jp",
+     "f": 955
     },
     {
-     "u": "FloorSniperAI",
-     "f": 373
-    },
-    {
-     "u": "AdemM154563277",
-     "f": 74
+     "u": "zkkrskrloz14813",
+     "f": 0
     }
    ],
    "first_caller": {
-    "u": "FloorSniperAI",
-    "at": "2026-11-22T12:46:34.000Z",
-    "url": "https://x.com/FloorSniperAI/status/2124484684738347287"
+    "u": "zkkrskrloz14813",
+    "at": "2026-11-23T21:45:18.000Z",
+    "url": "https://x.com/zkkrskrloz14813/status/2124982648141484205"
+   }
+  },
+  "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d": {
+   "query": "0x1d28d989f9e3ccb8b15d0cec601734514f958e4d OR $BASED",
+   "hourly": [
+    4554,
+    6795,
+    8551,
+    9821,
+    10095,
+    10492,
+    10204,
+    11360,
+    9905,
+    8754,
+    8089,
+    7972,
+    7708,
+    7219,
+    7005,
+    7275,
+    7284,
+    6828,
+    6722,
+    6424,
+    6673,
+    6116,
+    6006,
+    6067
+   ],
+   "m24": 187919,
+   "partial_hour": 2890
+  },
+  "bsc:0xa5c8e1513b6a08334b479fe4d71f1253259469be": {
+   "query": "0xa5c8e1513b6a08334b479fe4d71f1253259469be",
+   "hourly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m24": 0,
+   "partial_hour": 0,
+   "sample_posts": 0,
+   "sample_unique": 0,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 0.0,
+   "weighted_accounts": 0.0,
+   "scaled": false,
+   "top_mentioners": []
+  },
+  "bsc:0xb305e6954e4e0cd021c06ec355681abc8a00dbd7": {
+   "query": "0xb305e6954e4e0cd021c06ec355681abc8a00dbd7",
+   "hourly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m24": 0,
+   "partial_hour": 0,
+   "sample_posts": 0,
+   "sample_unique": 0,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 0.0,
+   "weighted_accounts": 0.0,
+   "scaled": false,
+   "top_mentioners": []
+  },
+  "bsc:0x5506599c722389a60580b5213ea1da60d64754a1": {
+   "query": "0x5506599c722389a60580b5213ea1da60d64754a1",
+   "hourly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m24": 1,
+   "partial_hour": 0,
+   "sample_posts": 1,
+   "sample_unique": 1,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 0.5,
+   "weighted_accounts": 0.5,
+   "scaled": false,
+   "top_mentioners": [
+    {
+     "u": "md_mahmutd",
+     "f": 88
+    }
+   ],
+   "first_caller": {
+    "u": "md_mahmutd",
+    "at": "2026-11-24T03:15:19.000Z",
+    "url": "https://x.com/md_mahmutd/status/2125065700687614331"
    }
   },
   "bsc:0x4902c5ebc598265ed2212b559b042de8a5eeec3f": {
@@ -1169,258 +1098,156 @@
    "scaled": false,
    "top_mentioners": []
   },
-  "bsc:0x4b3d30992f003c8167699735f5ab2831b2a087d3": {
-   "query": "0x4b3d30992f003c8167699735f5ab2831b2a087d3 OR $COLLECT",
-   "hourly": [
-    1606,
-    1928,
-    1679,
-    1969,
-    1876,
-    1742,
-    2349,
-    1990,
-    2101,
-    1804,
-    1673,
-    1414,
-    1315,
-    1024,
-    1156,
-    1159,
-    913,
-    1103,
-    1065,
-    1060,
-    1391,
-    1559,
-    1731,
-    1923
-   ],
-   "m24": 37530,
-   "partial_hour": 682,
-   "sample_posts": 25,
-   "sample_unique": 25,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 18.5,
-   "weighted_accounts": 27772.2,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "TheDebriefing17",
-     "f": 48726
-    },
-    {
-     "u": "SabeloDivinity",
-     "f": 24465
-    },
-    {
-     "u": "MasumOnchain",
-     "f": 7867
-    }
-   ]
-  },
-  "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d": {
-   "query": "0x1d28d989f9e3ccb8b15d0cec601734514f958e4d OR $BASED",
-   "hourly": [
-    5232,
-    5595,
-    6609,
-    6917,
-    8059,
-    8395,
-    8841,
-    8846,
-    8797,
-    8227,
-    7845,
-    7435,
-    7110,
-    6901,
-    6725,
-    6604,
-    6731,
-    6664,
-    6744,
-    6428,
-    6181,
-    6178,
-    5868,
-    5612
-   ],
-   "m24": 168544,
-   "partial_hour": 2062,
-   "sample_posts": 25,
-   "sample_unique": 25,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 19.0,
-   "weighted_accounts": 128093.44,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "viva_records",
-     "f": 60062
-    },
-    {
-     "u": "CCAMP_India",
-     "f": 17599
-    },
-    {
-     "u": "Masum4990",
-     "f": 8240
-    }
-   ]
-  },
   "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223": {
    "query": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223 OR $POWER",
    "hourly": [
-    10605,
-    13036,
-    13967,
-    14818,
-    16260,
-    16280,
-    16565,
-    15817,
-    15055,
-    14242,
-    13099,
-    12439,
-    11697,
-    11050,
-    10650,
-    10724,
-    10569,
-    11008,
-    10719,
-    11351,
-    11480,
-    11630,
-    11320,
-    11413
+    9411,
+    13618,
+    15617,
+    16495,
+    17809,
+    19165,
+    18862,
+    17942,
+    16884,
+    15318,
+    14490,
+    13818,
+    12828,
+    12050,
+    11337,
+    11439,
+    11087,
+    13027,
+    11492,
+    11431,
+    11353,
+    12573,
+    12275,
+    11775
    ],
-   "m24": 305794,
-   "partial_hour": 4044,
+   "m24": 332096,
+   "partial_hour": 5833,
    "sample_posts": 25,
    "sample_unique": 25,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 18.0,
-   "weighted_accounts": 220171.68,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 17.0,
+   "weighted_accounts": 225825.28,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "HISteveWilliams",
-     "f": 13994
+     "u": "morgan_downey",
+     "f": 9681
     },
     {
-     "u": "rep_am",
-     "f": 11035
+     "u": "Froyd369",
+     "f": 9530
     },
     {
-     "u": "Mobility28",
-     "f": 6170
+     "u": "nancyjosep45957",
+     "f": 6584
     }
    ]
   },
   "bsc:0x7ab8d02cbb51ff7223fde700eaaa2a91bf750314": {
    "query": "0x7ab8d02cbb51ff7223fde700eaaa2a91bf750314 OR $TART",
    "hourly": [
-    129,
-    199,
-    140,
-    153,
-    198,
-    186,
-    205,
-    136,
-    114,
-    141,
-    172,
-    118,
-    184,
-    137,
-    136,
-    145,
-    185,
-    85,
-    100,
-    102,
-    100,
-    95,
-    104,
-    93
+    52,
+    98,
+    121,
+    123,
+    121,
+    105,
+    116,
+    111,
+    115,
+    103,
+    149,
+    94,
+    98,
+    75,
+    64,
+    68,
+    72,
+    68,
+    68,
+    77,
+    57,
+    55,
+    84,
+    65
    ],
-   "m24": 3357,
-   "partial_hour": 23,
+   "m24": 2159,
+   "partial_hour": 43,
    "sample_posts": 25,
    "sample_unique": 22,
-   "sample_skipped_botlike": 4,
+   "sample_skipped_botlike": 3,
    "weighted_accounts_sample": 12.5,
-   "weighted_accounts": 1678.5,
+   "weighted_accounts": 1079.5,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "LngNguy20898150",
-     "f": 13150
+     "u": "MyTokencap",
+     "f": 22000
     },
     {
-     "u": "ZF01",
-     "f": 7426
+     "u": "PattayaUnf",
+     "f": 14379
     },
     {
-     "u": "Bundimorell",
-     "f": 4327
+     "u": "SiGembulEmesh",
+     "f": 5313
     }
    ]
   },
-  "bsc:0x725ccc7b5ceacb0324b64ccb7da3eca2cd3a6666": {
-   "query": "0x725ccc7b5ceacb0324b64ccb7da3eca2cd3a6666",
+  "robinhood:0x7de5699d584cd6cc1e22a7da3d603808eac7f088": {
+   "query": "0x7de5699d584cd6cc1e22a7da3d603808eac7f088 OR $Claude",
    "hourly": [
-    0,
-    0,
-    0,
-    23,
-    0,
-    1,
-    0,
-    17,
-    0,
-    0,
-    2,
-    5,
-    3,
-    5,
-    0,
-    13,
-    6,
-    2,
-    0,
-    5,
-    15,
-    0,
-    0,
-    8
+    3147,
+    4458,
+    4987,
+    5002,
+    4880,
+    4610,
+    4423,
+    4102,
+    4028,
+    3329,
+    3791,
+    3874,
+    3814,
+    4240,
+    4427,
+    4422,
+    4703,
+    5018,
+    4529,
+    3946,
+    4130,
+    4161,
+    4522,
+    4483
    ],
-   "m24": 105,
-   "partial_hour": 3,
+   "m24": 103026,
+   "partial_hour": 2211,
    "sample_posts": 25,
-   "sample_unique": 17,
-   "sample_skipped_botlike": 5,
-   "weighted_accounts_sample": 6.5,
-   "weighted_accounts": 27.3,
+   "sample_unique": 25,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 19.0,
+   "weighted_accounts": 78299.76,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "ASquirrelMoon",
-     "f": 2241
+     "u": "philosophysage",
+     "f": 310327
     },
     {
-     "u": "Aron6817",
-     "f": 566
+     "u": "eysann62",
+     "f": 18002
     },
     {
-     "u": "ruo_sheng1142",
-     "f": 167
+     "u": "0xlangeai",
+     "f": 14404
     }
    ]
   },
@@ -1443,6 +1270,44 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m24": 0,
+   "partial_hour": 0,
+   "sample_posts": 0,
+   "sample_unique": 0,
+   "sample_skipped_botlike": 0,
+   "weighted_accounts_sample": 0.0,
+   "weighted_accounts": 0.0,
+   "scaled": false,
+   "top_mentioners": []
+  },
+  "robinhood:0xa75b5c35b928044aec1410f1e1b5828efa16cd4c": {
+   "query": "0xa75b5c35b928044aec1410f1e1b5828efa16cd4c OR $WLTHL",
+   "hourly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
     1,
     0,
     0,
@@ -1452,586 +1317,146 @@
     0,
     0
    ],
-   "m24": 1,
+   "m24": 4,
    "partial_hour": 0,
-   "sample_posts": 1,
-   "sample_unique": 1,
+   "sample_posts": 4,
+   "sample_unique": 3,
    "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 0.5,
-   "weighted_accounts": 0.5,
+   "weighted_accounts_sample": 2.0,
+   "weighted_accounts": 2.0,
    "scaled": false,
    "top_mentioners": [
     {
-     "u": "alkia123",
-     "f": 11
+     "u": "dexalertsio",
+     "f": 19106
+    },
+    {
+     "u": "robindothood",
+     "f": 70
+    },
+    {
+     "u": "MasterPepeAI",
+     "f": 53
     }
    ],
    "first_caller": {
-    "u": "alkia123",
-    "at": "2026-11-23T02:44:23.000Z",
-    "url": "https://x.com/alkia123/status/2124695528852046065"
+    "u": "dexalertsio",
+    "at": "2026-11-23T20:07:55.000Z",
+    "url": "https://x.com/dexalertsio/status/2124958141679038518"
    }
   },
   "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4": {
    "query": "0x020bfc650a365f8bb26819deaabf3e21291018b4 OR $CASHCAT",
    "hourly": [
-    38,
-    49,
-    24,
-    69,
-    69,
-    65,
-    62,
-    47,
+    34,
     45,
-    37,
-    32,
-    57,
-    17,
-    25,
-    29,
-    20,
-    14,
-    23,
-    32,
-    24,
+    55,
+    60,
+    72,
+    59,
+    67,
+    47,
+    33,
+    39,
+    59,
+    45,
+    16,
     13,
-    14,
-    14,
-    40
+    13,
+    19,
+    15,
+    10,
+    18,
+    10,
+    26,
+    34,
+    21,
+    34
    ],
-   "m24": 859,
-   "partial_hour": 24,
-   "sample_posts": 25,
-   "sample_unique": 23,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 20.0,
-   "weighted_accounts": 687.2,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Theblackbullxxx",
-     "f": 184054
-    },
-    {
-     "u": "lexidyor",
-     "f": 95420
-    },
-    {
-     "u": "chadscabal",
-     "f": 24807
-    }
-   ]
+   "m24": 844,
+   "partial_hour": 22
   },
   "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571": {
    "query": "0x39dbed3a2bd333467115de45665cc57f813c4571",
    "hourly": [
-    11,
+    9,
+    17,
+    19,
+    15,
+    12,
+    14,
+    8,
     2,
     1,
-    5,
-    7,
+    1,
+    3,
+    1,
+    4,
     2,
+    0,
+    1,
+    0,
     3,
     2,
-    1,
-    5,
-    4,
+    3,
     1,
     2,
-    2,
-    0,
-    1,
-    0,
-    1,
-    5,
-    0,
-    0,
-    2,
-    1,
-    9
+    7,
+    3
    ],
-   "m24": 67,
-   "partial_hour": 4,
+   "m24": 130,
+   "partial_hour": 0,
    "sample_posts": 25,
-   "sample_unique": 19,
+   "sample_unique": 24,
    "sample_skipped_botlike": 0,
    "weighted_accounts_sample": 15.0,
-   "weighted_accounts": 40.2,
+   "weighted_accounts": 78.0,
    "scaled": true,
    "top_mentioners": [
     {
-     "u": "Kaffchad",
-     "f": 21284
+     "u": "goldisenna",
+     "f": 21079
     },
     {
      "u": "Lgk007",
-     "f": 13760
+     "f": 13782
     },
     {
-     "u": "sodeindemueez",
-     "f": 5469
+     "u": "egorfdrv",
+     "f": 3029
     }
    ]
   },
   "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": {
    "query": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
    "hourly": [
-    2,
-    2,
-    1,
-    2,
-    0,
-    1,
-    1,
     1,
     0,
-    2,
-    4,
-    3,
-    1,
     0,
-    2,
-    6,
-    0,
-    5,
     1,
-    1,
-    2,
-    4,
-    11,
-    2
-   ],
-   "m24": 54,
-   "partial_hour": 0,
-   "sample_posts": 25,
-   "sample_unique": 15,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 10.0,
-   "weighted_accounts": 21.6,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "chefchillio",
-     "f": 9757
-    },
-    {
-     "u": "dancrypto",
-     "f": 9587
-    },
-    {
-     "u": "CoinWingsAI",
-     "f": 2478
-    }
-   ]
-  },
-  "robinhood:0x18e674231a58c239dc7daedcffe15ec3a24cff5c": {
-   "query": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c OR $HOOKR",
-   "hourly": [
-    5,
-    17,
-    4,
-    3,
-    4,
-    8,
-    6,
-    14,
-    9,
-    5,
-    11,
-    6,
-    2,
-    3,
-    6,
-    6,
-    11,
-    7,
-    7,
-    7,
-    1,
-    4,
-    9,
-    4
-   ],
-   "m24": 159,
-   "partial_hour": 2,
-   "sample_posts": 25,
-   "sample_unique": 21,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 14.0,
-   "weighted_accounts": 89.04,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "brentradess",
-     "f": 23615
-    },
-    {
-     "u": "Kaffchad",
-     "f": 21284
-    },
-    {
-     "u": "brave_raf",
-     "f": 9346
-    }
-   ]
-  },
-  "robinhood:0xedbf91223639800bcd5756815caf908df3b890be": {
-   "query": "0xedbf91223639800bcd5756815caf908df3b890be OR $PRIORS",
-   "hourly": [
-    21,
-    22,
-    38,
-    31,
-    19,
-    39,
-    42,
-    23,
-    45,
     33,
-    28,
-    43,
-    28,
-    26,
-    29,
-    20,
-    28,
-    25,
-    24,
-    20,
-    14,
+    21,
     12,
-    14,
-    16
-   ],
-   "m24": 640,
-   "partial_hour": 4,
-   "sample_posts": 25,
-   "sample_unique": 22,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 13.0,
-   "weighted_accounts": 332.8,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "abike1999",
-     "f": 9607
-    },
-    {
-     "u": "kedaya",
-     "f": 4766
-    },
-    {
-     "u": "saturnaliasol",
-     "f": 1993
-    }
-   ]
-  },
-  "robinhood:0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": {
-   "query": "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3 OR $ORBIO",
-   "hourly": [
-    5,
-    8,
-    5,
-    7,
-    4,
-    11,
-    4,
-    4,
+    1,
     6,
-    11,
-    7,
-    9,
-    0,
+    4,
+    1,
+    2,
+    2,
+    1,
     3,
-    5,
-    1,
-    2,
-    1,
-    2,
-    3,
-    2,
-    1,
-    2,
-    7
-   ],
-   "m24": 110,
-   "partial_hour": 4,
-   "sample_posts": 25,
-   "sample_unique": 21,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 17.0,
-   "weighted_accounts": 74.8,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "raid100x",
-     "f": 906952
-    },
-    {
-     "u": "HOODdailyTK",
-     "f": 106814
-    },
-    {
-     "u": "ListMyProjectAI",
-     "f": 66532
-    }
-   ]
-  },
-  "robinhood:0x98096d17e191b3da1d5f99a6d7b3584351b11e18": {
-   "query": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18 OR $BONER",
-   "hourly": [
-    237,
-    278,
-    315,
-    380,
-    457,
-    398,
-    423,
-    400,
-    382,
-    308,
-    308,
-    418,
-    483,
-    523,
-    480,
-    407,
-    367,
-    364,
-    312,
-    337,
-    291,
-    271,
-    276,
-    249
-   ],
-   "m24": 8664,
-   "partial_hour": 101,
-   "sample_posts": 25,
-   "sample_unique": 24,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 15.5,
-   "weighted_accounts": 5371.68,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "Theblackbullxxx",
-     "f": 184054
-    },
-    {
-     "u": "Chelseabankereu",
-     "f": 10852
-    },
-    {
-     "u": "Ayozeszn",
-     "f": 5903
-    }
-   ]
-  },
-  "robinhood:0x6245e67affa44a23077f0ea7f981a8dc743a0c47": {
-   "query": "0x6245e67affa44a23077f0ea7f981a8dc743a0c47 OR $FRONG",
-   "hourly": [
-    10,
-    10,
-    4,
-    0,
-    5,
-    4,
-    1,
-    4,
-    5,
-    6,
     6,
     0,
-    5,
     1,
     0,
     1,
-    2,
-    2,
-    5,
-    1,
-    4,
-    3,
-    3,
+    0,
+    0,
+    0,
     3
    ],
-   "m24": 85,
-   "partial_hour": 1,
-   "sample_posts": 25,
-   "sample_unique": 19,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 11.0,
-   "weighted_accounts": 37.4,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "pumpdaily00",
-     "f": 11010
-    },
-    {
-     "u": "RHDaily__",
-     "f": 8852
-    },
-    {
-     "u": "nft_brewer",
-     "f": 3040
-    }
-   ]
-  },
-  "robinhood:0x56910d4409f3a0c78c64dd8d0545ff0705389870": {
-   "query": "0x56910d4409f3a0c78c64dd8d0545ff0705389870 OR $Index",
-   "hourly": [
-    440,
-    633,
-    673,
-    656,
-    793,
-    731,
-    698,
-    709,
-    626,
-    647,
-    548,
-    545,
-    524,
-    427,
-    505,
-    515,
-    601,
-    706,
-    919,
-    1063,
-    979,
-    988,
-    1053,
-    964
-   ],
-   "m24": 16943,
-   "partial_hour": 422,
-   "sample_posts": 25,
-   "sample_unique": 24,
-   "sample_skipped_botlike": 6,
-   "weighted_accounts_sample": 12.5,
-   "weighted_accounts": 8471.5,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "orangemen4indy",
-     "f": 2787
-    },
-    {
-     "u": "Saba_Duru",
-     "f": 2516
-    },
-    {
-     "u": "cleanAirBharat",
-     "f": 1935
-    }
-   ]
-  },
-  "robinhood:0x72be1277e198d0c476869253cb4e62807e14533c": {
-   "query": "0x72be1277e198d0c476869253cb4e62807e14533c OR $RAETO",
-   "hourly": [
-    0,
-    2,
-    5,
-    1,
-    1,
-    3,
-    2,
-    2,
-    7,
-    3,
-    5,
-    2,
-    4,
-    3,
-    4,
-    7,
-    7,
-    1,
-    9,
-    11,
-    0,
-    3,
-    2,
-    2
-   ],
-   "m24": 86,
-   "partial_hour": 0,
-   "sample_posts": 25,
-   "sample_unique": 14,
-   "sample_skipped_botlike": 1,
-   "weighted_accounts_sample": 9.5,
-   "weighted_accounts": 32.68,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "ChampAlphaX",
-     "f": 7478
-    },
-    {
-     "u": "pooop_real",
-     "f": 5578
-    },
-    {
-     "u": "presidentchartr",
-     "f": 2524
-    }
-   ]
-  },
-  "robinhood:0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc": {
-   "query": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc OR $ROBINCAT",
-   "hourly": [
-    1,
-    5,
-    6,
-    9,
-    7,
-    8,
-    6,
-    11,
-    10,
-    13,
-    6,
-    18,
-    3,
-    1,
-    1,
-    0,
-    3,
-    1,
-    2,
-    3,
-    0,
-    3,
-    4,
-    13
-   ],
-   "m24": 134,
-   "partial_hour": 1,
-   "sample_posts": 25,
-   "sample_unique": 14,
-   "sample_skipped_botlike": 0,
-   "weighted_accounts_sample": 8.5,
-   "weighted_accounts": 45.56,
-   "scaled": true,
-   "top_mentioners": [
-    {
-     "u": "uncnooman",
-     "f": 5532
-    },
-    {
-     "u": "CRAVECRO",
-     "f": 2385
-    },
-    {
-     "u": "robincatguy",
-     "f": 1674
-    }
-   ]
+   "m24": 99,
+   "partial_hour": 0
   }
  }
 }
