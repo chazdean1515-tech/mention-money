@@ -1,5 +1,5 @@
 {
- "ts": 1795946946,
+ "ts": 1795947459,
  "window_start": "2026-11-28T10:02:48Z",
  "source": "X via agent tools (counts + 25-post sample)",
  "note": "Counts are posts matching the contract address or cashtag. Cashtags can collide across coins with the same ticker.",
