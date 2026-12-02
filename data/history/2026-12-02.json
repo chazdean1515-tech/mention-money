@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-02",
+ "ts": 1796206324,
+ "picks": [
+  {
+   "key": "solana:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+   "chain_id": "solana",
+   "chain": "Solana",
+   "symbol": "Warren",
+   "address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+   "price_usd": 0.0935505588270414,
+   "score": 88,
+   "score_kind": "full"
+  },
+  {
+   "key": "base:0x9eadbe35f3ee3bf3e28180070c429298a1b02f93",
+   "chain_id": "base",
+   "chain": "Base",
+   "symbol": "LMTS",
+   "address": "0x9eadbe35f3ee3bf3e28180070c429298a1b02f93",
+   "price_usd": 0.0190972266569579,
+   "score": 75,
+   "score_kind": "no-account-sample"
+  },
+  {
+   "key": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+   "chain_id": "bsc",
+   "chain": "BNB Chain",
+   "symbol": "FIGHT",
+   "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+   "price_usd": 0.0276776637609017,
+   "score": 98,
+   "score_kind": "no-account-sample"
+  },
+  {
+   "key": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+   "chain_id": "robinhood",
+   "chain": "Robinhood Chain",
+   "symbol": "MOW",
+   "address": "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+   "price_usd": 0.269333275270399,
+   "score": 100,
+   "score_kind": "volume-only"
+  },
+  {
+   "key": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+   "chain_id": "robinhood",
+   "chain": "Robinhood Chain",
+   "symbol": "PONS",
+   "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+   "price_usd": 0.119610106744584,
+   "score": 90,
+   "score_kind": "volume-only"
+  },
+  {
+   "key": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "chain_id": "solana",
+   "chain": "Solana",
+   "symbol": "CLAUDIA",
+   "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "price_usd": 0.015151618108263392,
+   "score": 85,
+   "score_kind": "no-account-sample"
+  }
+ ],
+ "mention_leaders": [
+  {
+   "key": "solana:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+   "symbol": "Warren",
+   "chain": "Solana",
+   "m24": 416999
+  },
+  {
+   "key": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+   "symbol": "POWER",
+   "chain": "BNB Chain",
+   "m24": 392060
+  },
+  {
+   "key": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+   "symbol": "FIGHT",
+   "chain": "BNB Chain",
+   "m24": 246228
+  },
+  {
+   "key": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+   "symbol": "BASED",
+   "chain": "BNB Chain",
+   "m24": 189470
+  },
+  {
+   "key": "bsc:0x87acfa3fd7a6e0d48677d070644d76905c2bdc00",
+   "symbol": "SPACE",
+   "chain": "BNB Chain",
+   "m24": 182992
+  },
+  {
+   "key": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "symbol": "USELESS",
+   "chain": "Solana",
+   "m24": 73909
+  },
+  {
+   "key": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "symbol": "CLAUDIA",
+   "chain": "Solana",
+   "m24": 32578
+  },
+  {
+   "key": "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "symbol": "CATE",
+   "chain": "Solana",
+   "m24": 9813
+  },
+  {
+   "key": "solana:SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "symbol": "SPCX",
+   "chain": "Solana",
+   "m24": 8578
+  },
+  {
+   "key": "solana:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "symbol": "Bonk",
+   "chain": "Solana",
+   "m24": 7866
+  }
+ ]
+}
