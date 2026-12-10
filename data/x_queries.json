@@ -1,11 +1,11 @@
 {
- "ts": 1796810938,
- "start_time": "2026-12-08T10:08:39Z",
+ "ts": 1796897006,
+ "start_time": "2026-12-09T10:03:07Z",
  "queries": [
   {
-   "key": "solana:A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "query": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "symbol": "ZEC"
+   "key": "solana:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "query": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL OR $QEPE",
+   "symbol": "QEPE"
   },
   {
    "key": "solana:SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -13,14 +13,24 @@
    "symbol": "SPCX"
   },
   {
-   "key": "solana:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
-   "query": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
-   "symbol": "ALM"
+   "key": "solana:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+   "query": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+   "symbol": "CASH"
   },
   {
-   "key": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "query": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM OR $CLAUDIA",
-   "symbol": "CLAUDIA"
+   "key": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "query": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "symbol": "TWO"
+  },
+  {
+   "key": "solana:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+   "query": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump OR $HOLD",
+   "symbol": "HOLD"
+  },
+  {
+   "key": "solana:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
+   "query": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump OR $QNTS",
+   "symbol": "QNTS"
   },
   {
    "key": "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
@@ -28,24 +38,24 @@
    "symbol": "STONK"
   },
   {
-   "key": "solana:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-   "query": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH OR $ETCHY",
-   "symbol": "ETCHY"
+   "key": "solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+   "query": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+   "symbol": "Ban"
   },
   {
-   "key": "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
-   "query": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump OR $bullieve",
-   "symbol": "bullieve"
+   "key": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "query": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM OR $CLAUDIA",
+   "symbol": "CLAUDIA"
   },
   {
-   "key": "solana:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-   "query": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH OR $OPCAT",
-   "symbol": "OPCAT"
+   "key": "solana:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+   "query": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump OR $TripleT",
+   "symbol": "TripleT"
   },
   {
-   "key": "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-   "query": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump OR $CATE",
-   "symbol": "CATE"
+   "key": "solana:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "query": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump OR $VINE",
+   "symbol": "VINE"
   },
   {
    "key": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
@@ -53,34 +63,9 @@
    "symbol": "USELESS"
   },
   {
-   "key": "solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "query": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump OR $mihao",
-   "symbol": "mihao"
-  },
-  {
-   "key": "solana:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-   "query": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump OR $PINO",
-   "symbol": "PINO"
-  },
-  {
-   "key": "base:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-   "query": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd OR $KNTQ",
-   "symbol": "KNTQ"
-  },
-  {
    "key": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
    "query": "0x29cc30f9d113b356ce408667aa6433589cecbdca OR $ELSA",
    "symbol": "ELSA"
-  },
-  {
-   "key": "base:0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
-   "query": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263 OR $ants",
-   "symbol": "ants"
-  },
-  {
-   "key": "base:0x63706e401c06ac8513145b7687a14804d17f814b",
-   "query": "0x63706e401c06ac8513145b7687a14804d17f814b OR $AAVE",
-   "symbol": "AAVE"
   },
   {
    "key": "base:0x8c0d3adcf8ce094e1ae437557ec90a6374dc9bdd",
@@ -88,19 +73,9 @@
    "symbol": "OVPP"
   },
   {
-   "key": "base:0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
-   "query": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea OR $AXIS",
-   "symbol": "AXIS"
-  },
-  {
    "key": "base:0xed664536023d8e4b1640c394777d34abaff1df8f",
    "query": "0xed664536023d8e4b1640c394777d34abaff1df8f",
    "symbol": "POD"
-  },
-  {
-   "key": "base:0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-   "query": "0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-   "symbol": "REI"
   },
   {
    "key": "base:0x9b5e262cf9bb04869ab40b19af91d2dc85761722",
@@ -113,14 +88,29 @@
    "symbol": "Surplus"
   },
   {
+   "key": "bsc:0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+   "query": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d OR $STRN",
+   "symbol": "STRN"
+  },
+  {
    "key": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
    "query": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab OR $FIGHT",
    "symbol": "FIGHT"
   },
   {
+   "key": "bsc:0x99991c6aabba5a096f24f250b73580f5179b9999",
+   "query": "0x99991c6aabba5a096f24f250b73580f5179b9999",
+   "symbol": "CAP"
+  },
+  {
    "key": "bsc:0xa991f61940095aea0724ef54077223b048c5cf7b",
    "query": "0xa991f61940095aea0724ef54077223b048c5cf7b",
    "symbol": "DNA"
+  },
+  {
+   "key": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
+   "query": "0x69c98386f337109d5e3afc734a8c07c4251f6666 OR $RATS",
+   "symbol": "RATS"
   },
   {
    "key": "bsc:0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
@@ -133,29 +123,14 @@
    "symbol": "ZEST"
   },
   {
-   "key": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-   "query": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223 OR $POWER",
-   "symbol": "POWER"
-  },
-  {
-   "key": "bsc:0x97693439ea2f0ecdeb9135881e49f354656a911c",
-   "query": "0x97693439ea2f0ecdeb9135881e49f354656a911c OR $RAVE",
-   "symbol": "RAVE"
-  },
-  {
    "key": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
    "query": "0x1d28d989f9e3ccb8b15d0cec601734514f958e4d OR $BASED",
    "symbol": "BASED"
   },
   {
-   "key": "bsc:0xe0a281deff5c9d8d67af09d39340e134ac81b82e",
-   "query": "0xe0a281deff5c9d8d67af09d39340e134ac81b82e OR $wkeyDAO2",
-   "symbol": "wkeyDAO2"
-  },
-  {
-   "key": "robinhood:0xe0cd4e72769e7317891d1e49905878b7b14c67ac",
-   "query": "0xe0cd4e72769e7317891d1e49905878b7b14c67ac",
-   "symbol": "SI"
+   "key": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+   "query": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223 OR $POWER",
+   "symbol": "POWER"
   },
   {
    "key": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
@@ -163,29 +138,9 @@
    "symbol": "MOW"
   },
   {
-   "key": "robinhood:0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
-   "query": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18 OR $CLAWDE",
-   "symbol": "CLAWDE"
-  },
-  {
-   "key": "robinhood:0xbf36f3d3373046b6e04a17311aa3aa69d17c4bb1",
-   "query": "0xbf36f3d3373046b6e04a17311aa3aa69d17c4bb1 OR $CLAWDE",
-   "symbol": "CLAWDE"
-  },
-  {
    "key": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
    "query": "0x020bfc650a365f8bb26819deaabf3e21291018b4 OR $CASHCAT",
    "symbol": "CASHCAT"
-  },
-  {
-   "key": "robinhood:0x224a794031d54e49b46919ade2c55ff255dfdd97",
-   "query": "0x224a794031d54e49b46919ade2c55ff255dfdd97",
-   "symbol": "SS"
-  },
-  {
-   "key": "robinhood:0x385f4f8ae47651ce5f58f5265395a669f8281e18",
-   "query": "0x385f4f8ae47651ce5f58f5265395a669f8281e18 OR $MEME",
-   "symbol": "MEME"
   },
   {
    "key": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -193,24 +148,49 @@
    "symbol": "PONS"
   },
   {
+   "key": "robinhood:0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+   "query": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18 OR $CLAWDE",
+   "symbol": "CLAWDE"
+  },
+  {
+   "key": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
+   "query": "0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b OR $CHUMP",
+   "symbol": "CHUMP"
+  },
+  {
+   "key": "robinhood:0x385f4f8ae47651ce5f58f5265395a669f8281e18",
+   "query": "0x385f4f8ae47651ce5f58f5265395a669f8281e18 OR $MEME",
+   "symbol": "MEME"
+  },
+  {
    "key": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
    "query": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
    "symbol": "AI"
   },
   {
-   "key": "robinhood:0x4db7374e966097be94c6680d49156d580f097bbf",
-   "query": "0x4db7374e966097be94c6680d49156d580f097bbf OR $TIBBIR",
-   "symbol": "TIBBIR"
+   "key": "robinhood:0x94641b97010608c3827fb058074889f19868ff33",
+   "query": "0x94641b97010608c3827fb058074889f19868ff33 OR $VRAX",
+   "symbol": "VRAX"
   },
   {
-   "key": "robinhood:0x47b537f7c2c2183967fe5ba883291b8ada490db6",
-   "query": "0x47b537f7c2c2183967fe5ba883291b8ada490db6 OR $OFFROUTER",
-   "symbol": "OFFROUTER"
+   "key": "robinhood:0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+   "query": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c OR $HOOKR",
+   "symbol": "HOOKR"
   },
   {
-   "key": "robinhood:0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
-   "query": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b OR $WALLET",
-   "symbol": "WALLET"
+   "key": "robinhood:0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3",
+   "query": "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3 OR $ORBIO",
+   "symbol": "ORBIO"
+  },
+  {
+   "key": "robinhood:0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+   "query": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18 OR $BONER",
+   "symbol": "BONER"
+  },
+  {
+   "key": "robinhood:0x56910d4409f3a0c78c64dd8d0545ff0705389870",
+   "query": "0x56910d4409f3a0c78c64dd8d0545ff0705389870 OR $Index",
+   "symbol": "Index"
   }
  ]
 }
